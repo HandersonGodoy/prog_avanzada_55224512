@@ -1,3 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Matematicas</title>
+    <link rel="stylesheet" href="../Styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Fibonacci y Factorial</h2>
+
 <form method="POST" action="../controllers/matematicas_controller.php">
 <input type="number" name="numero" required>
 

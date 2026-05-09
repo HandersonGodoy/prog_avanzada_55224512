@@ -1,3 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conjuntos</title>
+    <link rel="stylesheet" href="../Styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Operaciones con Conjuntos</h2>
+
+
 <form method="POST" action="../controllers/conjuntos_controller.php">
 <input name="a" placeholder="1,2,3">
 <input name="b" placeholder="2,3,4">

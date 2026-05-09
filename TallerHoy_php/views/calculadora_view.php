@@ -1,3 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="../Styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Calculadora</h2>
+
 <form method="POST" action="../controllers/calculadora_controller.php">
 <input name="a">
 <input name="b">

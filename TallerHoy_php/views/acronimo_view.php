@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Acronimo</title>
+    <title>Acronimo</title> 
+    <link rel="stylesheet" href="../Styles.css">
 </head>
 <body>
 
